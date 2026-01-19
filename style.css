@@ -1,0 +1,127 @@
+/* RESET */
+* {
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* PAGE */
+body {
+    background: radial-gradient(circle at top, #111 0%, #000 60%);
+    margin: 0;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* MAIN STACK */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+    animation: fadeUp 1s ease forwards;
+}
+
+/* LOGO */
+.title {
+    border: 1.8px solid #fff;
+    padding: 10px 28px;
+    letter-spacing: 3px;
+    position: relative;
+}
+
+.title h1 {
+    color: white;
+    font-size: 32px;
+    margin: 0;
+}
+
+/* LOGIN / REGISTER CARD */
+.card {
+    background: linear-gradient(145deg, #3a3a3a, #2f2f2f);
+    border-radius: 14px;
+    padding: 35px;
+    width: 320px;
+
+    box-shadow:
+        0 20px 40px rgba(0, 0, 0, 0.7),
+        inset 0 1px 0 rgba(255, 255, 255, 0.05);
+
+    animation: scaleIn 0.9s ease forwards;
+}
+
+.card h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 25px;
+    letter-spacing: 2px;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+
+input {
+    background-color: #d2d9d9;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    transition: box-shadow 0.2s ease;
+}
+
+input:focus {
+    box-shadow: 0 0 0 2px rgba(255, 251, 0, 0.6);
+}
+
+/* BUTTON */
+button {
+    margin-top: 10px;
+    background-color: #fffb00;
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(255, 251, 0, 0.35);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* ANIMATIONS */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}

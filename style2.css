@@ -1,0 +1,174 @@
+* {
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at top, #111 0%, #000 60%);
+    margin: 0;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+/* PROJECT CARD */
+.project-card {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+
+    background: linear-gradient(145deg, #2e2e2e, #242424);
+    padding: 40px;
+    border-radius: 20px;
+
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7);
+    animation: fadeUp 1s ease forwards;
+}
+
+/* PROJECT IMAGE */
+.project-card img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 4px rgba(255, 255, 255, 0.05),
+        0 0 40px rgba(0, 200, 255, 0.35);
+}
+
+/* PROJECT TEXT */
+.project-info {
+    color: white;
+}
+
+.project-no {
+    color: #aaa;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.project-info h1 {
+    margin: 0 0 20px;
+    font-size: 32px;
+    letter-spacing: 2px;
+}
+
+/* DOWNLOAD BUTTON */
+.project-info a {
+    display: inline-block;
+    background-color: #fffb00;
+    color: black;
+    text-decoration: none;
+
+    padding: 12px 28px;
+    border-radius: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-info a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(255, 251, 0, 0.4);
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .project-card {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* CONTACT CARD */
+.contact-card {
+    background: linear-gradient(145deg, #1f1f1f, #141414);
+    border-radius: 22px;
+    padding: 50px;
+    text-align: center;
+
+    box-shadow:
+        0 25px 60px rgba(0, 0, 0, 0.75),
+        inset 0 1px 0 rgba(255, 255, 255, 0.04);
+
+    animation: fadeUp 1s ease forwards;
+}
+
+.contact-card h1 {
+    color: white;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.contact-text {
+    color: #bbb;
+    font-size: 15px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+/* CONTACT BUTTON */
+.contact-btn {
+    display: inline-block;
+    background-color: #fffb00;
+    color: black;
+    text-decoration: none;
+
+    padding: 14px 34px;
+    border-radius: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.contact-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(255, 251, 0, 0.45);
+}
+
+/* EMAIL TEXT */
+.contact-email {
+    margin-top: 25px;
+    color: #888;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+button{
+    display: inline-block;
+    background-color: #fffb00;
+    color: black;
+    text-decoration: none;
+
+    padding: 14px 34px;
+    border-radius: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
